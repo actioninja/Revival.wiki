@@ -1,3 +1,5 @@
+If you can't see the images, something's screwed with cubeupload.  I'm trying to work out a better solution for image hosting without just stuffing them on this repo.
+
 So I was surprised to see someone still updating SMPs revival, but I had some problems with what I was seeing with it.
 
 I set up a comparison of some old SMP made textures and some of the new non-SMP textures.
